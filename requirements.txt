@@ -1,0 +1,8 @@
+opencv-python
+opencv-contrib-python
+pillow
+numpy
+matplotlib
+scipy
+librosa
+soundfile
