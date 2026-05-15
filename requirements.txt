@@ -1,8 +1,11 @@
 opencv-python
-opencv-contrib-python
-pillow
 numpy
 matplotlib
-scipy
-librosa
+Pillow
+sounddevice
 soundfile
+librosa
+scipy
+SpeechRecognition
+playsound
+pyaudio
